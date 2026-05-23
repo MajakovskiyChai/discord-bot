@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 # BOT SETUP
 # =========================================================
 
-TOKEN = "MTUwNDU0MTg3MzE3NDM0NzgzNg.G5KmZM.LaGE-I5teMBaL2u4YI2_92_4sg8ONyOTCzxEhs"
+TOKEN = "MTUwNDU0MTg3MzE3NDM0NzgzNg.G06fG9.6aOqUg_RbYpfZjOul8ctXDZAn5HV0dfR4FWpQo"
 
 intents = discord.Intents.default()
 intents.message_content = True
